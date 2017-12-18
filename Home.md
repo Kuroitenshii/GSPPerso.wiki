@@ -13,4 +13,6 @@ Employé :
  4. Créer employé : Création d'employé supplémentaire dans l'entreprise
  5. Promotion/Rétrogradation : permet de promouvoir un employe, responsable ou retrograder un responsable, employe
  6. Exporter : exporter le PDF du CV
+ 7. Photo: ajouter une photo dans la base de données(non relié au CV)
+
 
